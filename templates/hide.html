@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Encrypt & Hide Message</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔒 Encrypt & Hide Message</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+      <label>Select Image:</label>
+      <input type="file" name="image" required>
+
+      <label>Enter Message to Hide:</label>
+      <textarea name="message" placeholder="Enter the secret..." required></textarea>
+
+      <label>Enter Passphrase:</label>
+      <input type="password" name="passphrase" placeholder="Enter a secret key" required>
+
+      <button type="submit" class="btn">Hide & Encrypt</button>
+    </form>
+
+    {% if message %}
+      <div class="output">{{ message|safe }}</div>
+    {% endif %}
+
+    <a href="/" class="back-btn">⬅ Back to Home</a>
+  </div>
+</body>
+</html>

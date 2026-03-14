@@ -1,0 +1,5 @@
+Flask
+stegano
+cryptography
+Pillow
+Werkzeug

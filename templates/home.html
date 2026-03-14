@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stegno Home</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🕵️‍♂️ Steganography Web App</h1>
+    <p>Hide or Reveal secret messages securely inside images with encryption.</p>
+    <div class="button-group">
+      <a href="/hide" class="btn">🔒 Encrypt & Hide Message</a>
+      <a href="/reveal" class="btn-secondary">🔓 Decrypt & Reveal Message</a>
+    </div>
+  </div>
+</body>
+</html>
